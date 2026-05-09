@@ -1,0 +1,17 @@
+name: S1_stable
+description: Stable network. Low latency, no failures. Baseline performance ceiling.
+seed: 1
+n_workers: 4
+dim: 1000
+max_iter: 100
+alpha: 0.0005
+initial_mode: RAR
+adaptive: true
+tau_lat: 0.050
+hysteresis: 0.20
+hold_iters: 5
+ema_alpha: 0.3
+t_live: 1.0
+fail_at_iter: {}
+ps_iter_timeout: 1.0
+wallclock_budget: 60.0

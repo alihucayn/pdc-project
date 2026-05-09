@@ -1,0 +1,18 @@
+name: S3_node_failure
+description: One worker terminates mid-run. Tests recovery from fail-stop.
+seed: 3
+n_workers: 4
+dim: 1000
+max_iter: 80
+alpha: 0.001
+initial_mode: RAR
+adaptive: true
+tau_lat: 0.050
+hysteresis: 0.20
+hold_iters: 3
+ema_alpha: 0.3
+t_live: 0.5
+fail_at_iter:
+  2: 30   # worker 2 dies at iteration 30
+ps_iter_timeout: 0.2
+wallclock_budget: 60.0

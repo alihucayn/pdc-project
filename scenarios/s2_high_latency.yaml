@@ -1,0 +1,17 @@
+name: S2_high_latency
+description: High per-message latency. Ring barrier compounds delay multiplicatively.
+seed: 2
+n_workers: 4
+dim: 1000
+max_iter: 80
+alpha: 0.010    # 10ms per message - high
+initial_mode: RAR
+adaptive: true
+tau_lat: 0.040  # threshold: switch to PS when avg iter time > 40ms
+hysteresis: 0.20
+hold_iters: 4
+ema_alpha: 0.3
+t_live: 2.0
+fail_at_iter: {}
+ps_iter_timeout: 2.0
+wallclock_budget: 90.0

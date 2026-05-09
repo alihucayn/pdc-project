@@ -1,0 +1,5 @@
+iter,kind,a,b,detail
+29,FAIL,2,fail-stop,missed heartbeat for 0.50s
+29,FAIL,0,fail-stop,missed heartbeat for 0.50s
+29,FAIL,1,fail-stop,missed heartbeat for 0.50s
+30,FAIL,3,fail-stop,missed heartbeat for 0.50s
